@@ -1,0 +1,71 @@
+# Page snapshot
+
+```yaml
+- img "adplus-dvertising"
+- iframe
+- banner:
+  - link:
+    - /url: https://demoqa.com
+    - img
+- img
+- text: Elements
+- img
+- img
+- text: Forms
+- img
+- list:
+  - listitem:
+    - img
+    - text: Practice Form
+- img
+- text: Alerts, Frame & Windows
+- img
+- img
+- text: Widgets
+- img
+- img
+- text: Interactions
+- img
+- img
+- text: Book Store Application
+- img
+- iframe
+- heading "Practice Form" [level=1]
+- heading "Student Registration Form" [level=5]
+- text: Name
+- textbox "First Name": Burhan
+- textbox "Last Name": Erol
+- text: Email
+- textbox "name@example.com": burhan.erol@example.com
+- text: Gender
+- radio "Male" [checked]
+- text: Male
+- radio "Female"
+- text: Female
+- radio "Other"
+- text: Other Mobile(10 Digits)
+- textbox "Mobile Number": "1234567890"
+- text: Date of Birth
+- textbox: 10 Sep 1990
+- text: Subjects Maths Physics
+- textbox
+- text: Hobbies
+- checkbox "Sports" [checked]
+- text: Sports
+- checkbox "Reading" [checked]
+- text: Reading
+- checkbox "Music"
+- text: Music Picture Select picture
+- button "Select picture"
+- text: Current Address
+- textbox "Current Address"
+- text: State and City Select State
+- textbox
+- text: Select City
+- textbox [disabled]
+- button "Submit"
+- iframe
+- img "Build PlayWright tests with AI"
+- iframe
+- contentinfo: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```
